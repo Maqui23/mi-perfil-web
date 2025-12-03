@@ -30,3 +30,9 @@ user_guide_src/cilexer/pycilexer.egg-info/*
 *.sublime-project
 /tests/tests/
 /tests/results/
+/tests/results/
+/writable/session/*
+/writable/cache/*
+/writable/logs/*
+!/writable/session/index.html
+!/writable/cache/index.html
