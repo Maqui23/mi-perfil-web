@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre mí - Alexis Ivan</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .bio {
+      margin-top: 40px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+    }
+
+    .progress {
+      height: 25px;
+      border-radius: 20px;
+    }
+
+    .progress-bar {
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Mi Portafolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+         <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="about.html">Sobre mí</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="projects.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Proyectos
+                        </a>
+                        <ul class="dropdown-menu bg-primary border-0 shadow" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item text-white" href="#trabajos">Trabajos</a></li>
+                            <li><a class="dropdown-item text-white" href="#ejercicios">Ejercicios</a></li>
+                            <li><hr class="dropdown-divider bg-light"></li>
+                            <li><a class="dropdown-item text-white" href="projects.html">Ver todos los proyectos</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+                </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container bio">
+    <h2 class="text-center text-primary mb-4">Sobre mí</h2>
+    <p>
+      ¡Hola! Soy <strong>Alexis Ivan Mamani Quilca</strong>, estudiante apasionado por la tecnología y el desarrollo
+      web.
+      Me gusta aprender constantemente nuevas herramientas y lenguajes de programación.
+    </p>
+  </section>
+  <section class="container bio mt-5 mb-5">
+    <h3 class="text-center text-primary mb-4">Habilidades Técnicas</h3>
+
+    <p><strong>HTML</strong></p>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-success" style="width: 90%;">90%</div>
+    </div>
+    <p><strong>CSS</strong></p>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-info" style="width: 80%;">80%</div>
+    </div>
+
+    <p><strong>JavaScript</strong></p>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-warning text-dark" style="width: 70%;">70%</div>
+    </div>
+
+    <p><strong>Bootstrap</strong></p>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-primary" style="width: 75%;">75%</div>
+    </div>
+  </section>
+  <footer class="bg-primary text-white text-center p-3">
+    © 2025 Alexis Ivan Mamani Quilca
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
