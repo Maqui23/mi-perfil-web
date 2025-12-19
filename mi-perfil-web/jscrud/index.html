@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Personas</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        input { padding: 5px; margin: 5px; }
+        button { padding: 5px 10px; cursor: pointer; margin-right: 5px; }
+        table { border-collapse: collapse; margin-top: 20px; width: 100%; max-width: 600px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f4f4f4; }
+    </style>
+</head>
+<body>
+
+    <h1>CRUD Personas</h1>
+
+    <form id="formu">
+        <input type="hidden" id="idp">
+        <input type="text" id="nombres" placeholder="Nombres">
+        <input type="text" id="apellidos" placeholder="Apellidos">
+    </form>
+    
+    <br>
+    
+    <button type="button" onclick="guardarPersona()">Guardar / Crear</button>
+    <button type="button" onclick="borrarTodo()">Borrar Todo</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombres</th>
+                <th>Apellidos</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+    </table>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

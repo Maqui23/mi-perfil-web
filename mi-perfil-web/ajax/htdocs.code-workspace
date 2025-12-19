@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../Users/pcc/Downloads/phpMyAdmin-5.2.3-all-languages"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "htdocs",
+		"liveServer.settings.port": 5501
+	}
+}

@@ -1,0 +1,30 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="jquery-3.7.1.min.js"></script>
+    <title>AJAX con JQuery</title>
+</head>
+
+<body> <button>AJAX</button>
+    <div id="respuesta"></div>
+    <script>
+        $(document).ready(function () {
+            $('button').click(function () {
+                $.ajax({
+                    url: 'function.html',
+                    beforeSend: function () {
+                        $('#respuesta').text('Cargando información')
+                    },
+                    success: function (data) {
+                        $('#respuesta').html(data)
+                    }
+                })
+            });
+        }) 
+    </script>
+</body>
+
+</html>

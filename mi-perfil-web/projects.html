@@ -1,0 +1,388 @@
+   <!DOCTYPE html>
+  <html lang="es">
+  
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Mis Proyectos</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+      
+      <style>
+          body {
+              background-color: #f8f9fa;
+              font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          }
+  
+          h2 {
+              color: #0d6efd;
+          }
+  
+          /* Estilo de Tarjetas */
+          .card {
+              border-radius: 15px;
+              min-height: 220px;
+              overflow: hidden;
+              transition: transform 0.3s ease, box-shadow 0.3s ease;
+              background: white;
+          }
+          
+          .card:hover {
+              transform: translateY(-5px);
+              box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+          }
+  
+          /* Contenedor del icono/imagen (Izquierda) */
+          .image-container {
+              flex: 0 0 140px;
+              background-color: #f1f3f5;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              padding: 20px;
+          }
+          
+          .image-container img {
+              max-width: 100%;
+              max-height: 100px;
+              object-fit: contain;
+          }
+  
+          /* Cuerpo de la tarjeta (Derecha) */
+          .card-body {
+              flex: 1;
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              padding: 1.5rem;
+          }
+  
+          .card-body h5 {
+              font-weight: 700;
+              color: #0d6efd;
+              margin-bottom: 0.5rem;
+          }
+  
+          .card-body p {
+              color: #6c757d;
+              font-size: 0.9rem;
+              margin-bottom: 1rem;
+          }
+  
+          .btn-custom {
+              align-self: flex-start;
+              padding: 8px 20px;
+              border-radius: 8px;
+              font-size: 0.9rem;
+          }
+  
+          .section-title {
+              margin-top: 60px;
+              margin-bottom: 30px;
+              text-align: center;
+              color: #0d6efd;
+              font-weight: bold;
+          }
+          
+          .icon-large {
+              font-size: 3.5rem;
+          }
+          
+          /* Separador para subtítulos dentro de tabs */
+          .tab-subtitle {
+              width: 100%;
+              border-bottom: 2px solid #e9ecef;
+              padding-bottom: 10px;
+              margin: 30px 0 20px 0;
+              color: #495057;
+              font-weight: 600;
+          }
+      </style>
+  </head>
+  
+  <body>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+          <div class="container-fluid">
+              <a class="navbar-brand fw-bold" href="index.html">Mi Portafolio</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                  <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNav">
+                  <ul class="navbar-nav ms-auto">
+                      <li class="nav-item"><a class="nav-link" href="about.html">Sobre mí</a></li>
+                      <li class="nav-item dropdown">
+                          <a class="nav-link dropdown-toggle active" href="projects.html" id="navbarDropdown"
+                              role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                              Proyectos
+                          </a>
+                          <ul class="dropdown-menu bg-primary border-0 shadow" aria-labelledby="navbarDropdown">
+                              <li><a class="dropdown-item text-white" href="#trabajos">Trabajos</a></li>
+                              <li><a class="dropdown-item text-white" href="#ejercicios">Ejercicios</a></li>
+                          </ul>
+                      </li>
+                      <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+                  </ul>
+              </div>
+          </div>
+      </nav>
+  
+      <section id="trabajos" class="container mt-5">
+          <h2 class="section-title">Trabajos Destacados</h2>
+          <div class="row g-4">
+              <div class="col-md-6">
+                  <div class="card shadow-sm d-flex flex-row">
+                      <div class="image-container">
+                          <img src="img/calc.jpg" alt="Calculadora">
+                      </div>
+                      <div class="card-body">
+                          <h5 class="card-title">Calculadora Web</h5>
+                          <p class="card-text">Aplicación funcional con lógica JS y diseño CSS moderno.</p>
+                          <a href="trabajos/calculadora.html" target="_blank" class="btn btn-outline-primary btn-custom">Ver Proyecto</a>
+                      </div>
+                  </div>
+              </div>
+              <div class="col-md-6">
+                  <div class="card shadow-sm d-flex flex-row">
+                      <div class="image-container">
+                          <img src="img/comp.png" alt="Paisaje CSS">
+                      </div>
+                      <div class="card-body">
+                          <h5 class="card-title">Arte con CSS</h5>
+                          <p class="card-text">Composición visual creada puramente con código CSS.</p>
+                          <a href="trabajos/paisaje.html" target="_blank" class="btn btn-outline-primary btn-custom">Ver Proyecto</a>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </section>
+  
+      <section id="ejercicios" class="container mt-5 mb-5">
+          <h2 class="section-title">Ejercicios Prácticos</h2>
+  
+          <ul class="nav nav-tabs justify-content-center border-0 mb-4" id="exerciseTabs">
+              <li class="nav-item"><a class="nav-link active rounded-pill px-4 mx-1" data-bs-toggle="tab" href="#html">HTML</a></li>
+              <li class="nav-item"><a class="nav-link rounded-pill px-4 mx-1" data-bs-toggle="tab" href="#css">CSS</a></li>
+              <li class="nav-item"><a class="nav-link rounded-pill px-4 mx-1" data-bs-toggle="tab" href="#php">PHP</a></li>
+              <li class="nav-item"><a class="nav-link rounded-pill px-4 mx-1" data-bs-toggle="tab" href="#js">JS & Apps</a></li>
+              <li class="nav-item"><a class="nav-link rounded-pill px-4 mx-1" data-bs-toggle="tab" href="#bootstrap">Bootstrap</a></li>
+          </ul>
+  
+          <div class="tab-content">
+              
+              <div class="tab-pane fade show active" id="html">
+                  <div class="row g-4">
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container">
+                                  <img src="img/html.svg" alt="HTML">
+                              </div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio HTML</h5>
+                                  <p class="card-text">Estructura básica de página web con etiquetas HTML.</p>
+                                  <a href="ejercicios/html01.html" class="btn btn-outline-danger btn-custom">Ver HTML</a>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+  
+              <div class="tab-pane fade" id="css">
+                  <div class="row g-4">
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container">
+                                  <img src="img/css.png" alt="CSS">
+                              </div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio 1</h5>
+                                  <p class="card-text">Uso de colores, bordes, márgenes y estilos avanzados.</p>
+                                  <a href="ejercicios/flex1.html" class="btn btn-outline-primary btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container">
+                                  <img src="img/css.png" alt="CSS">
+                              </div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio 2</h5>
+                                  <p class="card-text">Práctica de animaciones, transiciones y efectos visuales.</p>
+                                  <a href="ejercicios/flex2.html" class="btn btn-outline-primary btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container">
+                                  <img src="img/css.png" alt="CSS">
+                              </div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio 3</h5>
+                                  <p class="card-text">Uso de layouts flexibles y diseño adaptativo.</p>
+                                  <a href="ejercicios/flex3.html" class="btn btn-outline-primary btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+  
+              <div class="tab-pane fade" id="php">
+                  <div class="row g-4">
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 1</h5><p class="card-text">Variables y sintaxis.</p><a href="ejercicios/ejemplo1.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 2</h5><p class="card-text">Operadores aritméticos.</p><a href="ejercicios/ejemplo2.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 3</h5><p class="card-text">Estructuras de control.</p><a href="ejercicios/ejemplo3.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 4</h5><p class="card-text">Bucles y ciclos.</p><a href="ejercicios/ejemplo4.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 5</h5><p class="card-text">Arreglos (Arrays).</p><a href="ejercicios/ejemplo5.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 6</h5><p class="card-text">Funciones.</p><a href="ejercicios/ejemplo6.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 7</h5><p class="card-text">Manejo de Strings.</p><a href="ejercicios/ejemplo7.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 8</h5><p class="card-text">Formularios GET/POST.</p><a href="ejercicios/ejemplo8.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                      <div class="col-md-6"><div class="card shadow-sm d-flex flex-row"><div class="image-container"><i class="fab fa-php icon-large text-primary"></i></div><div class="card-body"><h5 class="card-title">PHP Ejemplo 9</h5><p class="card-text">Sesiones y Cookies.</p><a href="ejercicios/ejemplo9.php" class="btn btn-outline-primary btn-custom">Ver Resultado</a></div></div></div>
+                  </div>
+              </div>
+  
+              <div class="tab-pane fade" id="js">
+                  <div class="row g-4">
+                      
+                      <h5 class="tab-subtitle">Ejercicios Básicos</h5>
+                      
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/image.png" alt="JS"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio JS 01</h5>
+                                  <p class="card-text">Interactividad y manipulación del DOM.</p>
+                                  <a href="ejercicios/ejercicio_js1.html" class="btn btn-outline-warning btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/image.png" alt="JS"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio JS 02</h5>
+                                  <p class="card-text">Funciones y manejo de eventos.</p>
+                                  <a href="ejercicios/ejercicio_js2.html" class="btn btn-outline-warning btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/image.png" alt="JS"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio JS 03</h5>
+                                  <p class="card-text">Manipulación dinámica de HTML.</p>
+                                  <a href="ejercicios/ejercicio_js3.html" class="btn btn-outline-warning btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/image.png" alt="JS"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio JS 04</h5>
+                                  <p class="card-text">Lógica aplicada a formularios.</p>
+                                  <a href="ejercicios/ejercicio_js4.html" class="btn btn-outline-warning btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/image.png" alt="JS"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio JS 05</h5>
+                                  <p class="card-text">Interacción y validaciones básicas.</p>
+                                  <a href="ejercicios/ejercicio_js5.html" class="btn btn-outline-warning btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+  
+                      <h5 class="tab-subtitle mt-5">Proyectos y Aplicaciones</h5>
+  
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><i class="fas fa-sync-alt icon-large text-info"></i></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">AJAX Básico</h5>
+                                  <p class="card-text">Consumo de APIs y datos asíncronos.</p>
+                                  <a href="ajax/" class="btn btn-outline-info btn-custom">Ver Proyecto</a>
+                              </div>
+                          </div>
+                      </div>
+                    
+  
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><i class="fas fa-clipboard-check icon-large text-secondary"></i></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Formulario Validado</h5>
+                                  <p class="card-text">Validación de datos en cliente.</p>
+                                 <a href="formulario/formulario.html" class="btn btn-outline-secondary btn-custom">Ver Proyecto</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><i class="fab fa-js icon-large text-warning"></i></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">CRUD JavaScript</h5>
+                                  <p class="card-text">Manejo de DOM y Arrays localmente.</p>
+                                  <a href="jscrud/" class="btn btn-outline-warning btn-custom">Ver Proyecto</a>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+  
+              <div class="tab-pane fade" id="bootstrap">
+                  <div class="row g-4">
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/boot.png" alt="Bootstrap"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio Bootstrap 1</h5>
+                                  <p class="card-text">Diseño responsivo y sistema de grillas.</p>
+                                  <a href="ejercicios/boot01.html" class="btn btn-outline-primary btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/boot.png" alt="Bootstrap"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio Bootstrap 2</h5>
+                                  <p class="card-text">Uso de componentes visuales, cards y alertas.</p>
+                                  <a href="ejercicios/boot02.html" class="btn btn-outline-primary btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/boot.png" alt="Bootstrap"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio Bootstrap 3</h5>
+                                  <p class="card-text">Estilos con utilidades y tipografía.</p>
+                                  <a href="ejercicios/boot03.html" class="btn btn-outline-primary btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="card shadow-sm d-flex flex-row">
+                              <div class="image-container"><img src="img/boot.png" alt="Bootstrap"></div>
+                              <div class="card-body">
+                                  <h5 class="card-title">Ejercicio Bootstrap 4</h5>
+                                  <p class="card-text">Creación de una página web moderna completa.</p>
+                                  <a href="ejercicios/boot04.html" class="btn btn-outline-primary btn-custom">Ver Ejercicio</a>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+  
+          </div>
+      </section>
+  
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+  
+  </html>

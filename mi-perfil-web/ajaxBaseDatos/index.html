@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="jquery-3.7.1.min.js"></script>
+    <title>Base de Datos AJAX</title>
+</head>
+<body>
+    <h2>Registro de Personas</h2>
+    <form id="formulario" method="post">
+        <input type="text" name="nombres" placeholder="Nombres" required>
+        <input type="text" name="apellidos" placeholder="Apellidos" required>
+        <input type="submit" value="Guardar">
+    </form>
+    <h3>Listado Actual</h3>
+    <div id="respuesta"></div>
+    <script>
+        $(document).ready(function () {
+            $('input[type=submit]').click(function (e) {
+                e.preventDefault();
+                $.post('procesar.php', $("#formulario").serialize(), function (data) {
+                    alert(data);
+                    consultar();
+                    $('#formulario')[0].reset();
+                });
+            });
+
+            function consultar() {
+                $.ajax({
+                    url: 'consultar.php',
+                    dataType: "json",
+                    beforeSend: function () {
+                        $('#respuesta').text('Cargando información...');
+                    },
+                    success: function (data) {
+                        if (data.length === 0) {
+                            $('#respuesta').html('<i>No hay registros</i>');
+                            return;
+                        }
+                        var tabla = "<table border='1' cellpadding='5'><tr><th>ID</th><th>Nombres</th><th>Apellidos</th></tr>";
+                        data.forEach(function (fila) {
+                            tabla += "<tr><td>" + fila.id + "</td><td>" + fila.nombres + "</td><td>" + fila.apellidos + "</td></tr>";
+                        });
+                        tabla += "</table>";
+                        $('#respuesta').html(tabla);
+                    },
+                    error: function (xhr, status, error) {
+                        $('#respuesta').html('Error al cargar: ' + error);
+                    }
+                });
+            }
+            consultar();
+        });
+    </script>
+</body>
+</html>

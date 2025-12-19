@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documento AJAX</title>
+</head>
+
+<body> <button onclick="cargarajax()">AJAX</button>
+    <div id="respuesta"></div>
+    <script>
+        function cargarajax() {
+            var ajax = new XMLHttpRequest();
+            ajax.open('GET', 'function.html', true);
+            ajax.onreadystatechange = function () {
+                console.log("Estado cambio: " + ajax.readyState);
+                var resp = document.getElementById('respuesta');
+                if (ajax.readyState == 4) {
+                    resp.innerHTML = ajax.responseText;
+                } else {
+                    resp.innerHTML = "Espere porfavor";
+                }
+            }
+            ajax.send();
+        }
+    </script>
+</body>
+
+</html>
